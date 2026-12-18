@@ -1,0 +1,1123 @@
+.parent {
+    width: 100%;
+    height:630px;
+    /* border: 1px solid black; */
+    display: flex;
+    /* justify-content: space-between; */
+
+}
+
+.left {
+    width: 240px;
+    height: fit-content;
+    /* border: 1px solid black; */
+    /* background-color: aliceblue; */
+    position: fixed;
+
+}
+
+.left_top_div {
+    height: fit-content;
+    width: 240px;
+    /* background-color: yellow; */
+}
+
+.left_top_div1 {
+    height: 48px;
+    width: 230px;
+    cursor: pointer;
+    /* border: 1px solid black; */
+    margin: 5px;
+
+}
+.left_icone_div3{
+    height: 48px;
+    width: 48px;
+    border-radius: 8px;
+    /* background-color: rgb(121, 40, 40); */
+}
+.left_icone_div3:hover{
+    background-color: #e2e2e2;
+}
+
+
+.left_icone_div {
+    height: 48px;
+    width: 48px;
+    /* background-color: gainsboro; */
+}
+
+.left_icone_dive1 {
+    padding: 5px;
+
+}
+
+.left_top_div_blank {
+    height: 40px;
+}
+
+.left_center_div {
+    height: fit-content;
+    width: 240px;
+    cursor: pointer;
+    /* background-color: rebeccapurple; */
+}
+
+.left_center_div1 {
+    height: 48px;
+    width: 230px;
+    margin: 5px;
+    /* border: 1px solid black; */
+    border-radius: 8px;
+}
+.left_center_div1:hover {
+    background-color: #e2e2e2;
+}
+
+
+.left_text_div {
+    height: 20px;
+    width: 150px;
+    /* background-color: red; */
+    margin: -51px 48px;
+}
+
+.p2 {
+    font-size: 16px;
+    font-weight: 800;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.p1 {
+    font-size: 16px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.left_profile_div {
+    height: 48px;
+    width: 48px;
+    /* background-color: aliceblue; */
+}
+
+.left_profile_div1 {
+    height: 30px;
+    width: 30px;
+}
+
+.left_profile_div11 {
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    padding: 11px;
+}
+
+.left_bottom_div {
+    height: fit-content;
+    width: 240px;
+}
+
+.left_bottom_div1 {
+    height: 48px;
+    width: 230px;
+    margin: 5px;
+    cursor: pointer;
+    /* background-origin: 1px solid black; */
+    /* background-color: royalblue; */
+    border-radius: 8px;
+}
+.left_bottom_div1:hover {
+    background-color: #e2e2e2;
+}
+
+
+.right_parent {
+    height: 700px;
+    width: 1100px;
+    /* background-color: rgb(125, 125, 226); */
+    display: flex;
+    /* margin: auto; */
+    margin-left: 250px;
+}
+
+.story_post_div {
+    margin: auto;
+    height: fit-content;
+    max-width: 630px;
+    width: 100%;
+    /* border: 1px solid black; */
+    /* background-color: aqua; */
+    /* margin-left: 358px; */
+}
+.story_div {
+    height: 124px;
+    max-width: 591px;
+    /* border: 1px solid black; */
+    margin-top: 5px;
+    /* background-color: bisque; */
+    display: flex;
+    gap: 10px;
+    padding: 8px 9px;
+    overflow-x: scroll;
+}
+
+.story_div::-webkit-scrollbar{
+    display: none;
+}
+.story_div1 {
+    height: 102px;
+    width: 90px;
+    /* background-color: red; */
+
+
+}
+
+.round_div {
+    height: 86px;
+    width: 86px;
+    border: 4px solid;
+    border-color: #ff156a #de01af #ff156a #ff7f30;
+    border-radius: 50%;
+}
+.image1 {
+    height: 82px;
+    width: 82px;
+    border: 1px solid rgb(238, 237, 237);
+    border-radius: 50%;
+    padding: 1px;
+    cursor: pointer;
+
+}
+
+.username {
+    width: 93px;
+    height: 24px;
+    /* border: 1px solid black; */
+}
+.name {
+    font-size: 12px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin-top: 5px;
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+.post_parent {
+    height: fit-content;
+    max-width: 630px;
+    width: 100%;
+    /* border: 1px solid black; */
+    /* background-color: rgb(203, 203, 28); */
+    margin-top: 5px;
+}
+
+.post_parent2 {
+    height: fit-content;
+    max-width: 468px;
+    width: 100%;
+    /* background-color: yellow; */
+    margin: auto;
+}
+
+
+.post_div1 {
+    height: 44px;
+    max-width: 446px;
+    width: 100%;
+    /* background-color: aqua; */
+    margin: auto;
+   
+}
+
+.post_div11{
+    height: 35px;
+    max-width: 446px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    /* background-color: purple; */
+}
+
+.post_div1_left {
+    height: 35px;
+    max-width: 200px;
+    width: 100%;
+    /* background-color: red; */
+    /* display: flex; */
+}
+
+.post_profile1_image{
+    height: 34px;
+    max-width: 34px;
+    width: 100%;
+    border: 3px solid;
+    border-color: #ff156a #de01af #ff156a #ff7f30;
+    border-radius: 50%;
+    border-radius: 50%;
+}
+.post_profile1_image1{
+    height: 32px;
+    max-width: 32px;
+    width: 100%;
+    /* border: 1px solid black; */
+    border-radius: 50%;
+    padding: 1px;
+    /* margin-top: 10px; */
+    /* margin-top: -10px; */
+    cursor: pointer;
+}
+
+.post_div1_right {
+    height: 32px;
+    max-width: 24px;
+    width: 100%;
+    /* background-color: brown; */
+    /* margin-top: 10px; */
+}
+
+.post_div2 {
+    height: fit-content;
+    max-width: 468px;
+    width: 100%;
+    /* background-color: rgb(169, 175, 161); */
+    margin: auto;
+    /* margin-top: 8px; */
+}
+
+.img1 {
+    height: auto;
+    max-width: 468px;
+    width: 100%;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 5px;
+    display: block;
+    margin: auto;
+}
+
+/* .post_div3 {
+    max-width: 446px;
+    width: 100%;
+    height: 40px;
+    background-color: aqua;
+    margin: auto;
+    display: flex;
+} */
+.post_div33{
+    height: 40px;
+    max-width: 446px;
+    width: 100%;
+    /* background-color: plum; */
+    display: flex;
+    margin: auto;
+    justify-content: space-between;
+}
+
+
+
+
+.post_names{
+    max-width: 80px;
+    width: 100%;
+    height: 18px;
+    /* background-color: rgb(76, 0, 255); */
+    margin-top: -42px;
+    margin-left: 45px;
+    cursor: pointer;
+}
+.post_names1{
+    font-size: 14px;
+    font-weight: 500;
+    /* margin-top: -2px; */
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+.post_dot{
+    height: 18px;
+    max-width: 5px;
+    width: 100%;
+    margin-left: 130px;
+    margin-top: -15px;
+    /* background-color: purple; */
+    
+}
+.dot{
+    color: #6a717a; 
+    cursor: pointer;
+    
+}
+.post_time{
+    height: 18px;
+    max-width: 26px;
+    width: 100%;
+    margin-top: -35px;
+    margin-left: 135px;
+    /* background-color: rgb(121, 38, 38); */
+    
+}
+.post_time1{
+    font-size: 14px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #6a717a;
+    margin-top: 16px;
+    font-weight: 300;
+    cursor: pointer;
+}
+.post_div_right1{
+    height: 24px;
+    max-width: 24px;
+    width: 100%;
+    margin-top: 10px;
+    /* background-color: wheat; */
+    cursor: pointer;
+}
+.like_share_comment_div {
+    height: 40px;
+    max-width: 223px;
+    width: 100%;
+    /* background-color: red; */
+    display: flex;
+
+}
+
+.lsc_icone {
+    padding: 6px;
+}
+
+.lsc_icone1 {
+    height: 40px;
+    max-width: 30px;
+    width: 100%;
+    /* background-color: pink; */
+}
+
+
+.small_lsc:hover{
+    height: 25px;
+    width: 25px;
+}
+
+
+
+.lc {
+    height: 18px;
+    max-width: 35px;
+    width: 100%;
+    /* background-color: blue; */
+    margin-top: -5px;
+}
+
+.lc1 {
+    font-size: 14px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+    /* margin: -3px; */
+}
+
+.save_div {
+    height: 30px;
+    width: 30px;
+    /* width: 100%; */
+     margin-top: 7px;
+    /* background-color: blueviolet; */
+
+
+}
+
+
+.caption_div {
+    height: 30px;
+    max-width: 446px;
+    width: 100%;
+    margin: auto;
+    /* background-color: rgb(230, 131, 131); */
+    margin-top: -21px;
+}
+
+.caption {
+    font-size: 14px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+}
+
+.follow_parent {
+    height: fit-content;
+    width: 383px;
+    /* border: 1px solid black; */
+    /* background-color: blueviolet; */
+    /* margin: auto; */
+}
+
+
+
+
+
+
+
+.follow_div {
+    height: fit-content;
+    width: 319px;
+    /* border: 1px solid black; */
+    /* background-color: goldenrod; */
+}
+
+.switch {
+    height: 44px;
+    width: 319px;
+    /* border: ipx solid black; */
+    /* background-color: aqua; */
+    margin-top: 25px;
+}
+
+.see_all {
+    height: 20px;
+    width: 319px;
+    /* background-color: rgb(254, 254, 254); */
+    margin-top: 23px;
+
+}
+
+.suggested {
+    height: 19px;
+    width: 123px;
+    /* background-color: pink; */
+    margin-left: 10px;
+}
+
+.seeall {
+    height: 19px;
+    width: 50px;
+    /* background-color: lawngreen; */
+    margin-top: -30px;
+    margin-left: 265px;
+}
+
+
+h6 {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 14px;
+    color: #6a717a;
+    margin-top: 5px;
+}
+
+.see {
+    font-size: 12px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #0c1014;
+    font-weight: 500;
+    cursor: pointer;
+
+}
+
+.see:hover {
+    color: gray;
+}
+
+.minsha {
+    height: 44px;
+    width: 287px;
+    /* border: 1px solid black; */
+    /* background-color: beige; */
+    margin-top: 2px;
+    margin-left: 15px;
+
+}
+
+.minsha_left {
+    height: 44px;
+    width: 44px;
+    /* background-color: rgb(146, 132, 144); */
+
+}
+
+.follow_image {
+    height: 44px;
+    width: 44px;
+    /* border: 1px solid black; */
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.minshapk {
+    height: 19px;
+    width: 68px;
+    /* background-color: #ced9e5; */
+    margin-top: -56px;
+    margin-left: 52px;
+}
+
+.minsha_pk {
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.minsha_rasheed {
+    height: 19px;
+    width: 140px;
+    /* background-color: rgb(218, 218, 102); */
+    margin-top: -13px;
+    margin-left: 53px;
+}
+
+.minsharasheed {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 14px;
+    color: grey;
+}
+
+.switch1 {
+    height: 19px;
+    width: 35px;
+    /* background-color: rgb(224, 224, 174); */
+    margin-top: -25px;
+    margin-left: 250px;
+
+}
+
+.switch2 {
+    font-size: 12px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: blue;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.switch2:hover {
+    text-decoration: underline;
+}
+
+.follow {
+    height: 321px;
+    width: 319px;
+    /* border: 1px solid black; */
+    /* background-color: rgb(255, 0, 4); */
+    display: flex;
+    flex-direction: column;
+    /* gap: 1px; */
+    margin-top: 10px;
+}
+
+.follow1 {
+    height: 60px;
+    width: 315px;
+    /* background-color: pink; */
+}
+
+.follow11 {
+    height: 44px;
+    width: 287px;
+    /* border: 1px solid black; */
+    /* background-color: plum; */
+    margin-top: 8px;
+    margin-left: 16px;
+}
+
+.follow11_left {
+    height: 44px;
+    width: 44px;
+    /* background-color: yellow; */
+
+}
+
+.follow_profiles {
+    height: 44px;
+    width: 44px;
+    /* border: 1px solid black; */
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.user_name {
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: -40px;
+    margin-left: 70px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.followed {
+    font-size: 12px;
+    margin-top: -15px;
+    margin-left: 70px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.user_name1 {
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: -40px;
+    margin-left: 53px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.followed1 {
+    font-size: 12px;
+    margin-top: -15px;
+    margin-left: 53px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.blue_follow {
+    font-size: 12px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: blue;
+    margin-top: -35px;
+    margin-left: 250px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.blue_follow1 {
+    font-size: 12px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: blue;
+    margin-top: -35px;
+    margin-left: 267px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.navigation {
+    height: 112px;
+    width: 287px;
+    /* border: 1px solid black; */
+    /* background-color: #2a7acb; */
+    margin-top: 10px;
+    margin-left: 15px;
+}
+
+.navi1 {
+    height: 39px;
+    width: 287px;
+    /* background-color: rosybrown; */
+}
+
+.navi2 {
+    height: 19px;
+    width: 287px;
+    /* background-color: rosybrown; */
+    margin-top: 2px;
+}
+
+.a1 {
+    text-decoration: none;
+    font-size: 12px;
+    color: #6a717a;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.a1:hover {
+    text-decoration: underline;
+}
+
+/* .dot{
+    color: #6a717a;
+} */
+.navi22 {
+    font-size: 12px;
+    color: #6a717a;
+    text-transform: uppercase;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.div_msg {
+    height: 56px;
+    width: 100%;
+    /* background-color: yellow; */
+    /* border: 1px solid black; */
+    /* margin-left: -400px; */
+    /* margin-top: -165px; */
+    bottom: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    /* position:absolute; */
+}
+
+.div_msg1 {
+    height: 56px;
+    width: 50px;
+    /* background-color: rgb(0, 255, 21); */
+}
+
+.div_msg2 {
+    height: 56px;
+    width: 251px;
+    /* background-color: red; */
+}
+
+.messages_div {
+    height: 56px;
+    width: 251px;
+    border-radius: 35px;
+    background-color: rgb(255, 255, 255);
+    /* margin-top: 10px; */
+    margin-left: -30px;
+    box-shadow: 0px 4px 10px rgb(196, 196, 196);
+    cursor: pointer;
+    position: fixed;
+}
+
+.messages_div:hover {
+    background-color: rgb(240, 240, 240);
+}
+
+.message_div1 {
+    height: 55px;
+    width: 207px;
+    /* background-color: red; */
+    margin: auto;
+
+
+}
+
+.message_div11 {
+    height: 27px;
+    width: 207px;
+    /* background-color: wheat; */
+    display: flex;
+
+}
+
+.message_div2 {
+    height: 27px;
+    width: 37px;
+    margin-top: 13px;
+    /* background-color: green; */
+}
+
+.message_div3 {
+    height: 27px;
+    width: 73px;
+    margin-top: 15px;
+    /* background-color: rgb(34, 0, 128); */
+}
+
+.message_div4 {
+    height: 27px;
+    width: 50px;
+    margin-top: 15px;
+    /* background-color: rgb(105, 128, 0); */
+}
+
+.message_div5 {
+    height: 27px;
+    width: 47px;
+    margin-top: 15px;
+    display: flex;
+    /* background-color: green; */
+}
+
+.messages_div33 {
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: -1px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.message_profile1 {
+    height: 26px;
+    width: 26px;
+    border-radius: 50%;
+    background-color: wheat;
+}
+
+.message_profile11 {
+    height: 24px;
+    width: 24px;
+    padding: 1px;
+    border-radius: 50%;
+}
+
+.message_profile2 {
+    height: 26px;
+    width: 26px;
+    border-radius: 50%;
+    background-color: wheat;
+    margin-left: -6px;
+}
+
+.message_profile22 {
+    height: 24px;
+    width: 24px;
+    padding: 1px;
+    border-radius: 50%;
+}
+
+
+
+.mobile_view {
+    width: 766px;
+    height: fit-content;
+    display: none;
+}
+
+.top_div{
+    width: 100%;
+    position: fixed;
+    height: 60px;
+    top: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;background-color: rgb(255, 255, 255);
+}
+.top_div1{
+   margin-top: 5px;
+   margin-left: 17px;
+}
+
+
+.top_div2{
+    height: 44px;
+    width: 312px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    right: 0;
+    /* background-color: red; */
+}
+.top_search{
+    height: 44px;
+    width: 268px;
+    border-radius: 35px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.1);
+    background-color: rgb(246, 246, 246);
+    /* border: 1px solid rgb(223, 219, 219); */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: black;
+    margin-left: -17px;
+}
+.search_top_icone{
+    margin-top: 5px;
+    margin-left: 5px;
+    margin-left: 10px;
+}
+.search_top_icone1{
+    color: grey;
+}
+.search_text1{
+    font-size: 16px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: grey;
+}
+.top_like{
+    height: 24px;
+    width: 25px;
+    /* margin-left: -18px; */
+
+}
+.like_top{
+    margin-left: -28px;
+}
+
+
+
+
+
+
+.share_botton_div {
+    height: 56px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    /* background-color: yellow; */
+    margin-top: 450px;
+}
+
+.share_botton {
+    height: 56px;
+    width: 56px;
+    border-radius: 50%;
+    /* margin-top: 450px; */
+    /* margin-left: 670px; */
+    box-shadow: 0px 0px 8px rgb(196, 196, 196);
+    cursor: pointer;
+    /* position: fixed; */
+    background-color: rgb(254, 254, 254);
+}
+
+.botton_share {
+    height: 56px;
+    width: 100px;
+    /* background-color: green; */
+}
+
+.share_botton:hover {
+    background-color: rgb(240, 240, 240);
+}
+
+.share_botton1 {
+    padding: 16px;
+}
+
+.bottom_div1 {
+    height: 49px;
+    width: 100%;
+    display: flex;
+    margin: auto;
+    border-width: 1px 0px 0px 0px;
+    border-color: rgb(179, 179, 179);
+    border-style: solid;
+    bottom: 0;
+    right: 0;
+    position: fixed;
+    background-color: rgb(255, 255, 255);
+    justify-content: space-around;
+     /* background-color: green; */
+}
+.bd{
+    height: 48px;
+    width: 48px;
+    /* background-color: yellow; */
+}
+
+.bd1 {
+    height: 24px;
+    width: 24px;
+    margin-top: 13px;
+    margin-left: 12px;
+    /* background-color: wheat; */
+}
+
+.bd2 {
+    height: 24px;
+    width: 24px;
+    /* border: 1px solid black; */
+    border-radius: 50%;
+}
+
+
+
+@media screen and (max-width:1159px) {
+
+    .left {
+        width: 100px;
+    }
+
+    .p1 {
+        display: none;
+    }
+
+    .p2 {
+        display: none;
+    }
+
+    .follow_parent {
+        display: none;
+    }
+
+}
+
+
+
+
+@media screen and (max-width:767px) {
+
+    .mobile_view {
+        display: block;
+    }
+
+    .div_msg {
+        display: none;
+    }
+
+    .left {
+        display: none;
+    }
+
+    .post_div1 {
+        margin: auto;
+        max-width: 468px;
+        width: 100%;
+    }
+
+    .post_div2 {
+        margin: auto;
+        max-width: 468px;
+        width: 100%;
+    }
+
+    .post_parent{
+        margin: auto;
+        max-width: 630px;
+        width: 100%;
+    }
+
+    .post_parent2 {
+        margin: auto;
+        max-width: 468px;
+        width: 100%;
+    }
+    .story_post_div{
+        margin-top: 53px;
+    }
+
+
+}
+
+
+
+
+@media screen and (max-width:1024px) {
+    .right_parent {
+        margin: auto;
+        max-width: 670px;
+        width: 100%;
+
+    }
+
+    .post_div1 {
+        margin: auto;
+        max-width: 630px;
+        width: 100%;
+    }
+
+    .post_div2 {
+        margin: auto;
+    }
+}
+/* @media screen and (max-width:320px) {
+ .td222{
+    margin-left: 10px;
+ }
+ .td23{
+    margin-left: 15px;
+ }
+ 
+} */
+
+@media screen and (max-width:1496px){
+    .parent{
+        height: 540px;
+    }
+    .left_bottom_div{
+       margin-top: -33px;
+    }
+    .left_center_div{
+       margin-top: -33px;
+    }
+}
+@media screen and (max-width: 485px){
+     .story_post_div{
+        margin-top: 25px;
+    }
+}
+@media screen and (max-width:344px) {
+    .top_div2{
+        position: fixed;
+        left: 17px;
+    }
+    
+}
+@media screen and (max-width:320px) {
+    .top_div2{
+        margin-left: 17px;
+    }
+    
+}
+
+
